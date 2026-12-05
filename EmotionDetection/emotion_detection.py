@@ -22,8 +22,9 @@ def emotion_detector(text_to_analyze):
         emotion = {}
         emotion['anger'] = None
         emotion['disgust'] = None
-        emotion['sadness'] = None
+        emotion['fear'] = None
         emotion['joy'] = None
+        emotion['sadness'] = None
         emotion['dominant_emotion'] = None
     else:
         emotion = json.loads(response.text)["emotionPredictions"][0]["emotion"]
