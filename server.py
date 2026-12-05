@@ -19,7 +19,7 @@ def detect_emotion():
     """
     text_to_analyze = request.args.get("textToAnalyze")
     emotion = emotion_detector(text_to_analyze)
-    
+
     dominant_emotion = emotion.pop("dominant_emotion")
 
     if dominant_emotion is None:
@@ -30,7 +30,7 @@ def detect_emotion():
 
     # Find the index for sadness
     i = emotion.find("'s")
-    
+
     # Replace ',' between the values of joy and sadness with 'and'
     return f"{emotion[:i-2]} and {emotion[i:]}. The dominant emotion is {dominant_emotion}"
 
