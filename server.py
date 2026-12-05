@@ -22,6 +22,9 @@ def detect_emotion():
     
     dominant_emotion = emotion.pop("dominant_emotion")
 
+    if dominant_emotion is None:
+        return "Invalid text! Please try again!"
+
     # Remove encapsuling {}
     emotion = str(emotion)[1:-1]
 
